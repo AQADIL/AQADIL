@@ -16,7 +16,7 @@ I founded **AkadilEDU** to make mathematics guidance easier to reach. Its web pl
 
 ## Selected projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%"><a href="https://akadiledu.web.app"><img src="./assets/akadiledu.svg" alt="AkadilEDU: math guidance at scale" width="100%" /></a></td>
 <td width="50%"><a href="https://github.com/AQADIL/DriveAI"><img src="./assets/driveai.svg" alt="DriveAI: computer vision for vehicle-condition screening" width="100%" /></a></td>
