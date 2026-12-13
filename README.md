@@ -1,45 +1,24 @@
-<p align="center"><img src="./assets/hero.svg" alt="Akadil Alish — build what matters" width="100%" /></p>
+<h1 align="center">Akadil Alish</h1>
+<p align="center"><strong>Software engineer · AI researcher · founder of AkadilEDU</strong><br>Astana, Kazakhstan</p>
 
-<p align="center"><strong>Astana, Kazakhstan · Software engineering · Applied AI · Education</strong></p>
+<p align="center">I started by teaching mathematics to students my age. That grew into the question behind my work: how can a learner get useful guidance when a personal tutor is out of reach? I build products around real needs, then test the models behind them carefully enough to know what they can claim.</p>
 
-I began by teaching mathematics to students my age. That experience still shapes what I build: a useful system should meet a real person where they are, help them take the next step, and earn trust through evidence. My work moves between learning products, computer vision, and the infrastructure that makes ideas usable.
+<p align="center"><a href="https://akadiledu.web.app">AkadilEDU</a> · <a href="https://github.com/AQADIL/AkadilEDU/tree/docs/akadiledu-sana-portfolio">Sana AI research</a> · <a href="https://doi.org/10.5281/zenodo.25014232">Education preprint</a> · <a href="https://doi.org/10.21203/rs.3.rs-11256936/v1">DriveAI preprint</a></p>
 
-<p align="center"><a href="https://akadiledu.web.app"><b>AkadilEDU ↗</b></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25014232"><b>Education research ↗</b></a> &nbsp;·&nbsp; <a href="https://doi.org/10.21203/rs.3.rs-11256936/v1"><b>Vision research ↗</b></a></p>
+## What I build
 
-## The work behind the mission
+| Project | Purpose |
+| --- | --- |
+| **[AkadilEDU](https://akadiledu.web.app)** · [research code](https://github.com/AQADIL/AkadilEDU/tree/docs/akadiledu-sana-portfolio) | Mathematics lessons, practice and mock exams for Kazakhstan, plus research on individual study plans. Sana AI explores multilingual guidance, learner modeling, image input and symbolic mathematics. |
+| **[DriveAI](https://github.com/AQADIL/DriveAI)** | Vehicle-condition screening from photos for ride-hailing intake. [Research preprint](https://doi.org/10.21203/rs.3.rs-11256936/v1). |
+| **[JudGO](https://judgo.tech)** | Live coding duels with a Go-backed judge and real-time match progress. |
+| **[PDDTest MAX](https://pddtestmax.web.app)** | Multilingual driving-theory preparation in Kazakhstan. |
+| **[PAY IT FWD](https://github.com/AQADIL/PAY-IT-FWD)** | A service exchange where helping someone earns credit to request help later. |
+| **[AqadilOS](https://aqadilos.web.app)** | My work presented as a browser-based operating system. |
 
-<p align="center"><img src="./assets/ecosystem.svg" alt="AkadilEDU web, PRIME Telegram practice, and Sana AI research implementation" width="100%" /></p>
+## Skills & tools
 
-I founded **AkadilEDU** to make mathematics guidance easier to reach. Its web platform brings lessons, practice, and mock exams together; **AkadilEDU PRIME** supports short-form practice in Telegram. **Sana AI** is my research implementation for multilingual tutoring and individual study plans: it combines learner modeling, visual questions, and symbolic mathematics. The aim is simple to state and hard to build well: help each student see what to study next and why.
-
-**Explore:** [platform](https://akadiledu.web.app) · [Sana AI research code](https://github.com/AQADIL/AkadilEDU/tree/docs/akadiledu-sana-portfolio) · [AkadilEDU preprint](https://doi.org/10.5281/zenodo.25014232)
-
-## Selected projects
-
-<table width="100%">
-<tr>
-<td width="50%"><a href="https://akadiledu.web.app"><img src="./assets/akadiledu.svg" alt="AkadilEDU: math guidance at scale" width="392" /></a></td>
-<td width="50%"><a href="https://github.com/AQADIL/DriveAI"><img src="./assets/driveai.svg" alt="DriveAI: computer vision for vehicle-condition screening" width="392" /></a></td>
-</tr>
-<tr>
-<td><a href="https://judgo.tech"><img src="./assets/judgo.svg" alt="JudGO: real-time coding competition" width="392" /></a></td>
-<td><a href="https://pddtestmax.web.app"><img src="./assets/pddtest.svg" alt="PDDTest MAX: driving-theory preparation" width="392" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/AQADIL/PAY-IT-FWD"><img src="./assets/payitfwd.svg" alt="PAY IT FWD: service exchange" width="392" /></a></td>
-<td><a href="https://aqadilos.web.app"><img src="./assets/aqadilos.svg" alt="AqadilOS: interactive browser-based portfolio" width="392" /></a></td>
-</tr>
-</table>
-
-**DriveAI** studies vehicle condition from photos for ride-hailing intake. [Read the preprint](https://doi.org/10.21203/rs.3.rs-11256936/v1). **JudGO** turns programming practice into live duels with a Go-backed judge. **PDDTest MAX** brings multilingual driving-theory preparation to Kazakhstan. **PAY IT FWD** explores a service exchange built around reciprocal help. **AqadilOS** lets visitors explore my work through a browser-based operating system.
-
-## My approach
-
-<p align="center"><img src="./assets/method.svg" alt="Listen to the learner, build the system, evaluate the model, improve the next step" width="100%" /></p>
-
-## Tools I use
-
-Tools I have used across research, product engineering, and deployment.
+The icons mark tools I have worked with across research, software and deployment.
 
 **AI and scientific computing**
 
