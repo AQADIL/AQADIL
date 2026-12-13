@@ -18,16 +18,16 @@ I founded **AkadilEDU** to make mathematics guidance easier to reach. Its web pl
 
 <table width="100%">
 <tr>
-<td width="50%"><a href="https://akadiledu.web.app"><img src="./assets/akadiledu.svg" alt="AkadilEDU: math guidance at scale" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/AQADIL/DriveAI"><img src="./assets/driveai.svg" alt="DriveAI: computer vision for vehicle-condition screening" width="100%" /></a></td>
+<td width="50%"><a href="https://akadiledu.web.app"><img src="./assets/akadiledu.svg" alt="AkadilEDU: math guidance at scale" width="392" /></a></td>
+<td width="50%"><a href="https://github.com/AQADIL/DriveAI"><img src="./assets/driveai.svg" alt="DriveAI: computer vision for vehicle-condition screening" width="392" /></a></td>
 </tr>
 <tr>
-<td><a href="https://judgo.tech"><img src="./assets/judgo.svg" alt="JudGO: real-time coding competition" width="100%" /></a></td>
-<td><a href="https://pddtestmax.web.app"><img src="./assets/pddtest.svg" alt="PDDTest MAX: driving-theory preparation" width="100%" /></a></td>
+<td><a href="https://judgo.tech"><img src="./assets/judgo.svg" alt="JudGO: real-time coding competition" width="392" /></a></td>
+<td><a href="https://pddtestmax.web.app"><img src="./assets/pddtest.svg" alt="PDDTest MAX: driving-theory preparation" width="392" /></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/AQADIL/PAY-IT-FWD"><img src="./assets/payitfwd.svg" alt="PAY IT FWD: service exchange" width="100%" /></a></td>
-<td><a href="https://aqadilos.web.app"><img src="./assets/aqadilos.svg" alt="AqadilOS: interactive browser-based portfolio" width="100%" /></a></td>
+<td><a href="https://github.com/AQADIL/PAY-IT-FWD"><img src="./assets/payitfwd.svg" alt="PAY IT FWD: service exchange" width="392" /></a></td>
+<td><a href="https://aqadilos.web.app"><img src="./assets/aqadilos.svg" alt="AqadilOS: interactive browser-based portfolio" width="392" /></a></td>
 </tr>
 </table>
 
