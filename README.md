@@ -1,9 +1,9 @@
 <h1 align="center">Akadil Alish</h1>
-<p align="center"><strong>Software engineer · AI researcher · founder of AkadilEDU</strong><br>Astana, Kazakhstan</p>
+<p align="center"><strong>Founder · full-stack developer · AI/ML researcher</strong><br>Astana, Kazakhstan</p>
 
-<p align="center">I started by teaching mathematics to students my age. That grew into the question behind my work: how can a learner get useful guidance when a personal tutor is out of reach? I build products around real needs, then test the models behind them carefully enough to know what they can claim.</p>
+<p align="center">I have never been interested in playing it safe. I turn ambitious ideas into working software—AI systems, real-time products, and tools people can use. I like the risk of starting something difficult, and the responsibility of making it work.</p>
 
-<p align="center"><a href="https://akadiledu.web.app">AkadilEDU</a> · <a href="https://github.com/AQADIL/AkadilEDU/tree/docs/akadiledu-sana-portfolio">Sana AI research</a> · <a href="https://doi.org/10.5281/zenodo.25014232">Education preprint</a> · <a href="https://doi.org/10.21203/rs.3.rs-11256936/v1">DriveAI preprint</a></p>
+<p align="center"><a href="https://judgo.tech">JudGO</a> · <a href="https://github.com/AQADIL/DriveAI">DriveAI</a> · <a href="https://akadiledu.web.app">AkadilEDU</a> · <a href="https://aqadilos.web.app">AqadilOS</a></p>
 
 ## What I build
 
@@ -68,8 +68,6 @@ The icons mark tools I have worked with across research, software and deployment
 `REST` · `WebSockets` · `CI/CD` · `cloud deployment` · `networking`
 
 ## Activity
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=AQADIL&show_icons=true&hide_border=true&theme=transparent" alt="AQADIL GitHub activity" /></p>
 
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AQADIL/AQADIL/output/github-contribution-grid-snake-dark.svg" />
